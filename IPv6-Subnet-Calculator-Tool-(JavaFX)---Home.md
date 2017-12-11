@@ -1,5 +1,3 @@
-Welcome to the IPv6-Subnet-Calculator-Tool-JavaFX!   
-
 # Introduction   
 
 I will try to explain functions I used inside the application together with a technique for how to find adjacent subnets.   
